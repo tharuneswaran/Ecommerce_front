@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import axios from 'axios';
+import API_URL from '../config';
 import {
     Box,
     Button,
@@ -38,7 +39,7 @@ const Shop = ({ onAddToCart }) => {
     };
 
     useEffect(() => {
-        axios.get('http://localhost:5000/addProducts')
+        axios.get(`${API_URL}/addProducts`)
             .then(res => {
                 const validProducts = res.data.filter(item => item.productName && item.productName.trim() !== "");
                 setProducts(validProducts);

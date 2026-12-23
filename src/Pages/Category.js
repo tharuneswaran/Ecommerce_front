@@ -1,13 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import axios from 'axios';
+import API_URL from '../config';
 import './Home.css';
 
 const Category = () => {
     const [categories, setCategories] = useState([]);
 
     useEffect(() => {
-        axios.get('http://localhost:5000/categories')
+        axios.get(`${API_URL}/categories`)
             .then(res => setCategories(res.data))
             .catch(err => console.log(err));
     }, []);

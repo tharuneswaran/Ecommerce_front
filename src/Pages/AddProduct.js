@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import { TextField, Button } from '@mui/material';
 import './AddProduct.css';
 import axios from 'axios';
+import API_URL from '../config';
 
 const AddProduct = () => {
 
@@ -33,7 +34,7 @@ const AddProduct = () => {
       productImage: product.productImage.replace(/"/g, '').trim(),
     };
 
-    axios.post('http://localhost:5000/addProducts', cleanedProduct)
+    axios.post(`${API_URL}/addProducts`, cleanedProduct)
       .then(res => {
         console.log(res.data);
         alert('Product added!');
