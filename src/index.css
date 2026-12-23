@@ -1,13 +1,58 @@
+:root {
+  --bg-ivory: #f7f4ef;
+  --bg-surface: #ffffff;
+  --bg-obsidian: #111111;
+  --bg-subtle: #efebe4;
+  --text-primary: #1a1a1a;
+  --text-muted: #66615a;
+  --accent-gold: #b08d57;
+  --accent-gold-dark: #8e6f3f;
+  --border-classic: #dfd8cc;
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --shadow-classic: 0 6px 24px rgba(17, 17, 17, 0.08);
+  --transition-classic: all 0.3s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  background-color: var(--bg-ivory);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Shared classic section heading */
+.classic-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.5px;
+}
+
+.classic-divider {
+  width: 64px;
+  height: 2px;
+  background-color: var(--accent-gold);
+  margin: 12px auto 0;
+}
+
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
 }
